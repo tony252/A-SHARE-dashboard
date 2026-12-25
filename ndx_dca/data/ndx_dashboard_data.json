@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 02:43:21",
+ "generated_at": "2026-12-25 06:42:15",
  "last_trading_day": "2026-12-24",
  "is_trading_day": true,
  "ndx": 28003.51,
@@ -28,8 +28,8 @@
  "start_date": "2026-07-10",
  "total_invested": 803000.0,
  "total_shares": 28.994026,
- "current_value": 811935.0,
- "pnl": 8935.0,
+ "current_value": 811934.0,
+ "pnl": 8934.0,
  "return_rate": 1.11,
  "ndx_return_since_start": -6.11,
  "ndx_start_value": 29825.11,
@@ -2050,6 +2050,6 @@
   766721.2972540798,
   770561.8870094199,
   793988.92974856,
-  811934.5062523899
+  811934.4970312598
  ]
 }
